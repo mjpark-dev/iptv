@@ -55,7 +55,7 @@ http://koreatv.dothome.co.kr/kbsstory.php
 #EXTINF:-1 group-title="한국생방송" ,KBSLife
 http://koreatv.dothome.co.kr/kbslife.php
 #EXTINF:-1 group-title="한국생방송" ,KBSDrama
-http://koreatv.dothome.co.kr/kbsdrama.php
+http://koreatv.dothome.co.kr/kbsdrama.php/m3u8
 #EXTINF:-1 group-title="한국생방송" ,KBSJoy
 http://koreatv.dothome.co.kr/kbsjoy.php
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://kenpark76.github.io/logo/JTBC2.png",JTBC2(고화질)
@@ -68,12 +68,6 @@ https://backup.760515.xyz/playlist/LIFETIME-playlist.m3u8
 http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
 #EXTINF:-1 group-title="한국생방송" ,mbcnet
 http://koreatv.dothome.co.kr/mbcnet.php
-#EXTINF:-1 group-title="한국생방송" ,MBC 드라마넷
-https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=68C10C1503E33EA4EF4645173F91EB4025F738A58B0382293FD0D5aB462330D65Fa0F38C3A42DB4E60F839313FbEC15F9DB92FF1D6ACB2C0F996333305AD50EAEF8A80A3B3B2B4A14537398C62B65231C1A335DE4FA0E39CC6E4FD9214D0405474C2DAB28C7A9016EB5B6F7D87920C534D548D7BD12917758C98999135F6E7A1&v=3
-#EXTINF:-1 group-title="한국생방송" ,MBC에브리원
-https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6DC1CA14B39D3CD46D4815BE38516A4EB56F34F5480F22C431E0DBaF762B3716B8a6A3613F42304D60533931FAbA2123C3F3B8C74265C797AFDA38D61A483991A5A2685237E343D81C5534B8B37F567C393CABC6982C0B9B2AE1EE2BE120FDB69FC8F985C78D19C0C76ECCB890CBF7A93F2FC2866BB74755D8BC353AF566F5D0&v=3
-#EXTINF:-1 group-title="한국생방송" ,MBC M
-https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?_lsu_sa_=6E412C1CC3D83724284545683B31D64365F73195170C12413A20CAa8C6963FF648a603F431E24444200E381127bB61CED5DD390381700245A331BDE36782907CF30CABCE4A930BBE46A90428E8F8E5A4862A65794C8886CC15A151C930C80E36EFE6F4682E00E2155E15ED62D8455C8C&v=3
 #EXTINF:-1 group-title="한국생방송" ,MBC ON
 http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_on
 #EXTINF:-1 group-title="한국생방송",중화TV
