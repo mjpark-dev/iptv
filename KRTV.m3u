@@ -1,35 +1,35 @@
 #EXTM3U
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://kenpark76.github.io/logo/KBS1.png",KBS 1
-https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/vc1_stream3.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ0NDUsInBhdGgiOiIvbzIifQ.kQkXJVV-L3K_go5FoOqh-cNUwF04v3XdGE3Zc0_kn1w
+https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/KBS_2_logo.svg/512px-KBS_2_logo.svg.png",KBS 2
-https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a855bb341eb80e791db1d96034/01a0a855bea1153d78652fe2d08706/vc1_stream3.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ0NjgsInBhdGgiOiIvbzIifQ.aobKW5TdIpXnAreMbUuhjlhgmqMXOFW5iEKmt0tfzQM
+https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://kenpark76.github.io/logo/SBS.png", SBS
-http://1.222.207.80:1935/live/cjbtv/chunklist_w38222235.m3u8
+https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://kenpark76.github.io/logo/MBC.png",MBC
-https://tving-live-o2-tcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/af1a1b0027547ee728c919fef672201f/o2/v1/019b07fc4c12153d7865286682f0d3/019b07fca9701eb80e79295b4c7664/dmMxX3N0cmVhbTMubTN1OA==/vc1_stream3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXRjZG4udHZpbmcuY29tLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc0MTQ0OTh9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=mao9Lsz8QOqrYgfHD-GLv53DBcTOYiDcxe8j29l3F-jlYkLZ~oJe-i8Jz-qQStpk-NSNdjQdXxLFlnQGgRxldlxiHGK82YMwSvuiL9667dljEUYrkzIWMjuKvRiNlvy9sXXeYYL7ofiROskuDsv9g0nNvaujUl3PimQcQYNC0Lzn~NbCHGhZrNgnjuEFMFtth2GEvic1mgPjpqZUDYSCWNamvs-TfQ1494-nwN2gXMKljegxIAqvOFrWEQcbmJydcbxrPuyETWbrlm9-sgDTg3LAlJ3H-FsGaIjgvyHAdwVgyI1n25p8jjQdYlETN18~WHtAOZt38STldD9xO4q-HQ__&Key-Pair-Id=K3TMJVXKIOXYK3
+https://backup.760515.xyz/playlist/MBC-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://kenpark76.github.io/logo/MBN.png",mbn
-https://noh-slb-samsung-fastcdn.uplus.co.kr/mbn.stream/noll_index-v1-a1.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&castis.cid=mbn.stream
+https://backup.760515.xyz/playlist/MBN-playlist.m3u8
 #EXTINF:-1 tvg-id="TVChosun.kr" tvg-logo="https://i.imgur.com/62EwaCG.png" group-title="한국생방송",TV Chosun
 http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="한국생방송" tvg-logo="https://kenpark76.github.io/logo/연합뉴스TV.png",연합뉴스
-https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3NDE0NTI3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=S6Gk2VkxsmsSPubPfBoxvlk3nFNbhY-2oupOvF2jGr1WQs~SsO~Zq4sT~1alhXEXlqtjeUela-zDK-8LRfs9Qax1yItNqNPihgbDTY~u35YhnP~padTeejWv~KLeCskjVTuIrRvDqhdqzkrIn9LzDbWEKlnc5NPwG~-pXoLh8q3OmJRIQe9aaZJbKPFYSE8B8rT5jMWG1KKJ6fz3YdRpkFHuSHiMcHFhCDBNdtsrTbxlMrlDBCknU1DCB1vs8PpWcsEm1EpvM0zltjc5Mj0f85-fd8eWDrT4vYGOl-eDOCubqWCAUUaqSWKfzhlsW3UNRtaCPneu0AwWhAbckU2~bA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+https://backup.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송", YTN
-https://tving-live-o2-xcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ1NDcsInBhdGgiOiIvbzIifQ.ngajCvLuOXRD3oIdb-ioKeJMp14I1EvjamoH4AwRA0Q
+https://backup.760515.xyz/playlist/YTN-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송", 채널A
-https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTczMjg0OTYsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OC4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.vi_KmJYoilFaIJZC-NdM9_VC3w2Q4_-tw_wsdXujtb8&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=294222997&ads.program_code=P001789558&ads.channel_code=C01583&ads.asn=17853&ads.mcc=450&ads.mnc=06&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=274da794-209d-4d49-a8fa-a26fd033d2a8&ads.gid=TG_01a2791b-d480-7b2f-899d-764a09253eaa&pf=chrome_2.21.14_hlsjs&sgn.xr=768&sgn.vc=1%2C3&sgn.osn=windows&sgn.osv=10&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=158.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.14&ads.product_id=www.tving.com
+https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A-playlist.m3u8
 #EXTINF:-1 tvg-id="tvN" tvg-logo="https://iili.io/2UfQSCF.png" group-title="한국생방송", tvN
-https://tving-live-o2-xcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ2ODUsInBhdGgiOiIvbzIifQ.4ixFEn7Fsd58khg5CHHu6l1zUmjrvnziV--Yb3gRBpY
+https://backup.760515.xyz/playlist/tvN-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송", jtbc
 https://noh-slb-samsung-fastcdn.uplus.co.kr/jtbc.stream/noll_index-v1-a1.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&castis.cid=jtbc.strea
 #EXTINF:-1 tvg-id="TVChosun2.kr" tvg-logo="https://i.imgur.com/Ev5JoBJ.png" group-title="한국생방송",TV Chosun 2 (720p)
 #EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
 http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTINF:-1 group-title="한국생방송",MBN플러스
-https://tving-live-o2-ktcdn.tving.com/o2/v1/019db8dc792a1eb80e7942932b5c1/019dd8e25eab153d7865157cdbfbda/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3NDE0NzQwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Rb1Byf-~0arhjkIR8eU863w~9JHQbxmzT9sXpnkAJcwhao8bedvd3FKXTL80I4PWESsIGLyDkuApUtjEupDAHh4FJl1fVOo~ef13nnFGJ-7njfw2JQmCdCMv1b21CqVqaIDdBSwO~-pJzIqZMLMtQSEM4Go~yaqNqrXr~I2Cdb6xJ5w4VVI7HgSn9Knq-VGvClSw~jDbCNh7-O7kO-OmLaqlQc4dTlAIgRM3KonjCSzr9ID3cWhgfZuv2IHJ~H~s7OnohtkS5zBB2lXvJOVmS1cQbise5pQn4el4kBrv3O-i-Cw0FWjYIaPhT4F~L0rQksKG66e0nAiZVXb25wUJzQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+https://backup.760515.xyz/playlist/MBN%20%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송",채널A플러스
-https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019ed904d9651eb80e79cd7979dc5/019ed90583cd153d78653cb4bf7bdd/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTczMjg2NjgsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OC4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.PbA2Jf7smIe68-B1XEtmC3RSxEwLmujCR8KVuQHrufA&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=294222997&ads.program_code=P001570972&ads.channel_code=C17141&ads.asn=17853&ads.mcc=450&ads.mnc=06&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=274da794-209d-4d49-a8fa-a26fd033d2a8&ads.gid=TG_01a2791e-74a9-722b-bd43-89baf3c1c9a0&pf=chrome_2.21.14_hlsjs&sgn.xr=768&sgn.vc=1%2C3&sgn.osn=windows&sgn.osv=10&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=158.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.14&ads.product_id=www.tving.com
+https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송",mnet
-https://tving-live-o2-ktcdn.tving.com/o2/v1/019d66afd810153d786553381d0e3/019d719c3005153d786553381d0f0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3NDE0ODE3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=gPnYCghUgMQg-kCs15N8XO23TkTRV-QCA0pCFFlu4KAGPj4rnB3WLvfi8RfhNsfX7a-LmiObpxa01CfmXVB7GURvjCiNX6JAsXMQWp2f1BiA39hLdJixQti9eG-84Qe1Mh2Cqq39N34kHKnqXIuVw~DhuPKwN3d3HZVCJYIouPa69KCasXOP3A3Gsd10iuv-UVDH2~z9dS3yndpC3xUrZAAW9kyT6q9SuObQojCP4qCdjAc1UBVMBAJwAnk2jzH8yBpIrMgF74qZzKVqLVpJIH9xHAKfU0anSpNMUBmC6UsRbsz~cRgS0ExumijzoomL3EZKyq8B-uNxM9KV~H1dyg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+https://backup.760515.xyz/playlist/Mnet-playlist.m3u8
 #EXTINF:-1 group-title="한국생방송"  tvg-id="KoreanCentralTelevision.kp@SD", 조선방송 (576p)
 #EXTVLCOPT:http-referrer=https://kcnawatch.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
